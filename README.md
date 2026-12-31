@@ -19,11 +19,11 @@ Cyber Finance City turns practice questions from a finance course into a 3D city
 <table>
 <tr>
 <td><a href="https://zeeekrom.github.io/cyber-finance-city/film/"><img src="film/preview.jpg" alt="Play System Scan, an 84-second narrated walkthrough of Cyber Finance City" width="520"></a></td>
-<td><a href="media/poster.en.jpg"><img src="media/poster.en.jpg" alt="Cyber Finance City one-page poster" width="207"></a></td>
+<td><a href="media/poster.jpg"><img src="media/poster.jpg" alt="Cyber Finance City one-page poster" width="207"></a></td>
 </tr>
 <tr>
 <td align="center"><a href="https://zeeekrom.github.io/cyber-finance-city/film/">Narrated film, 84 seconds (synthetic voice)</a></td>
-<td align="center"><a href="media/poster.en.jpg">One-page poster</a> · <a href="media/poster.zh.jpg">中文</a></td>
+<td align="center"><a href="media/poster.jpg">Poster, October 2026</a></td>
 </tr>
 </table>
 

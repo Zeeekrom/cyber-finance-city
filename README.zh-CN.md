@@ -19,11 +19,11 @@ Cyber Finance City（赛博金融都市）把金融课的练习题做成一座�
 <table>
 <tr>
 <td><a href="https://zeeekrom.github.io/cyber-finance-city/film/"><img src="film/preview.jpg" alt="播放 System Scan：Cyber Finance City 的 84 秒讲解短片" width="520"></a></td>
-<td><a href="media/poster.zh.jpg"><img src="media/poster.zh.jpg" alt="Cyber Finance City 一页海报" width="207"></a></td>
+<td><a href="media/poster.jpg"><img src="media/poster.jpg" alt="Cyber Finance City 一页海报" width="207"></a></td>
 </tr>
 <tr>
 <td align="center"><a href="https://zeeekrom.github.io/cyber-finance-city/film/">讲解短片，84 秒，英文旁白（合成语音）</a></td>
-<td align="center"><a href="media/poster.zh.jpg">一页海报</a> · <a href="media/poster.en.jpg">English</a></td>
+<td align="center"><a href="media/poster.jpg">海报，2026 年 10 月</a></td>
 </tr>
 </table>
 
